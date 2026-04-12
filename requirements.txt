@@ -1,3 +1,1 @@
-undetected-chromedriver==1.4.1
-selenium==4.21.0
-telethon==1.36.0
+telethon
